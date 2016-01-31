@@ -2,8 +2,10 @@ Welcome to the SchedulerApp wiki!
 
 This is the wiki page of SchedulerApp Open source project
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+# Features expected for Release 1
+
+* Add Tasks
+* Prioritize tasks
+* Add comments and images
+* Signup new users
+* Edit and Delete Tasks
